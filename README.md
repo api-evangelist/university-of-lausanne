@@ -91,21 +91,25 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [University Of Lausanne Agentic Access](https://apis.io/agentic-access/university-of-lausanne/university-of-lausanne-agentic-access/)
+- [University of Lausanne Agentic Access](https://apis.io/agentic-access/university-of-lausanne/university-of-lausanne-agentic-access/)
 
-#### JSON Schema (2)
+#### JSON Schema (6)
 
 The data models the API reads and writes.
 
+- [ApiRoot](https://apis.io/schemas/university-of-lausanne/university-of-lausanne-api-root/)
+- [CollectionPage](https://apis.io/schemas/university-of-lausanne/university-of-lausanne-collection-page/)
 - [DSpace Community](https://apis.io/schemas/university-of-lausanne/university-of-lausanne-community/)
+- [CommunityPage](https://apis.io/schemas/university-of-lausanne/university-of-lausanne-community-page/)
 - [SPICA Project](https://apis.io/schemas/university-of-lausanne/university-of-lausanne-project/)
+- [SearchResult](https://apis.io/schemas/university-of-lausanne/university-of-lausanne-search-result/)
 
 #### JSON Structure (2)
 
 Data models expressed in JSON Structure.
 
-- [University Of Lausanne Community Structure](https://apis.io/json-structure/university-of-lausanne/university-of-lausanne-community-structure/)
-- [University Of Lausanne Project Structure](https://apis.io/json-structure/university-of-lausanne/university-of-lausanne-project-structure/)
+- [University of Lausanne Community Structure](https://apis.io/json-structure/university-of-lausanne/university-of-lausanne-community-structure/)
+- [University of Lausanne Project Structure](https://apis.io/json-structure/university-of-lausanne/university-of-lausanne-project-structure/)
 
 #### JSON-LD (1)
 
@@ -123,11 +127,11 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [University Of Lausanne Datacite Client Example](https://apis.io/examples/university-of-lausanne/university-of-lausanne-datacite-client-example/)
-- [University Of Lausanne Listcollections Example](https://apis.io/examples/university-of-lausanne/university-of-lausanne-listCollections-example/)
-- [University Of Lausanne Listcommunities Example](https://apis.io/examples/university-of-lausanne/university-of-lausanne-listCommunities-example/)
-- [University Of Lausanne Queryprojects Example](https://apis.io/examples/university-of-lausanne/university-of-lausanne-queryProjects-example/)
-- [University Of Lausanne Searchobjects Example](https://apis.io/examples/university-of-lausanne/university-of-lausanne-searchObjects-example/)
+- [University of Lausanne Datacite Client Example](https://apis.io/examples/university-of-lausanne/university-of-lausanne-datacite-client-example/)
+- [University of Lausanne Listcollections Example](https://apis.io/examples/university-of-lausanne/university-of-lausanne-listCollections-example/)
+- [University of Lausanne Listcommunities Example](https://apis.io/examples/university-of-lausanne/university-of-lausanne-listCommunities-example/)
+- [University of Lausanne Queryprojects Example](https://apis.io/examples/university-of-lausanne/university-of-lausanne-queryProjects-example/)
+- [University of Lausanne Searchobjects Example](https://apis.io/examples/university-of-lausanne/university-of-lausanne-searchObjects-example/)
 
 #### Collections (4)
 
@@ -145,30 +149,31 @@ Spectral rulesets for the provider's contracts.
 - [University of Lausanne — jsonschema rules](https://apis.io/rules/university-of-lausanne/university-of-lausanne-jsonschema-spectral-rules/)
 - [University of Lausanne API Rules](https://apis.io/rules/university-of-lausanne/university-of-lausanne-rules/)
 
-#### Security (2)
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [University Of Lausanne Authentication](https://apis.io/security/university-of-lausanne/university-of-lausanne-authentication/)
-- [University Of Lausanne Domain Security](https://apis.io/security/university-of-lausanne/university-of-lausanne-domain-security/)
+- [University of Lausanne Authentication](https://apis.io/security/university-of-lausanne/university-of-lausanne-authentication/)
+- [University of Lausanne Domain Security](https://apis.io/security/university-of-lausanne/university-of-lausanne-domain-security/)
+- [University of Lausanne Vulnerability Disclosure](https://apis.io/security/university-of-lausanne/university-of-lausanne-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [University Of Lausanne Plans Pricing](https://apis.io/plans/university-of-lausanne/university-of-lausanne-plans-pricing/)
+- [University of Lausanne Plans Pricing](https://apis.io/plans/university-of-lausanne/university-of-lausanne-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [University Of Lausanne Rate Limits](https://apis.io/rate-limits/university-of-lausanne/university-of-lausanne-rate-limits/)
+- [University of Lausanne Rate Limits](https://apis.io/rate-limits/university-of-lausanne/university-of-lausanne-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [University Of Lausanne Finops](https://apis.io/finops/university-of-lausanne/university-of-lausanne-finops/)
+- [University of Lausanne Finops](https://apis.io/finops/university-of-lausanne/university-of-lausanne-finops/)
 
 ## Where to find this API
 
@@ -182,21 +187,22 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Terms of service](https://www.unil.ch/unil/en/home/termes/conditions/informations-legales.html)
 - [Privacy policy](https://www.unil.ch/unil/en/home/termes/conditions/protection-des-donnees.html)
 - [GitHub](https://github.com/openscienceunil)
+- [Status](https://status.unil.ch/)
 
 ## API Evangelist rating
 
-**Kin Score 45.0** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 47.0** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 82.1 |
-| Contract quality | 53.8 |
+| Contract quality | 64.3 |
 | Contract governance | 35.6 |
-| Operational transparency | 18.4 |
+| Operational transparency | 19.0 |
 | Developer ergonomics | 33.3 |
-| Access clarity | 39.5 |
+| Access clarity | 36.2 |
 
-**Agent readiness 28.2** — agent-aware
+**Agent readiness 31.6** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -207,7 +213,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | na |
 | Error Semantics | documented (partial credit) |
-| OpenAPI Examples | documented (partial credit) |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -221,6 +227,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 32.4** — Education & Research
 
